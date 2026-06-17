@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Ops Dashboard</title>
+    <meta name="description" content="Dashboard for multiplayer game match data including leaderboard, flagged players, and matchmaking.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Game Ops Dashboard</h1>
+            <div class="stats" id="dashboard-stats">
+                <!-- Stats will be populated here -->
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="leaderboard">Leaderboard</button>
+            <button class="tab-btn" data-tab="flagged">Flagged Players</button>
+            <button class="tab-btn" data-tab="matchmaking">Matchmaking</button>
+        </nav>
+
+        <main>
+            <section id="leaderboard" class="tab-content active">
+                <div class="table-container">
+                    <table id="leaderboard-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Player ID</th>
+                                <th>Region</th>
+                                <th>Score</th>
+                                <th>Kills</th>
+                                <th>Deaths</th>
+                                <th>K/D</th>
+                                <th>Ping</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="flagged" class="tab-content">
+                <div class="table-container">
+                    <table id="flagged-table">
+                        <thead>
+                            <tr>
+                                <th>Player ID</th>
+                                <th>Match ID</th>
+                                <th>Score</th>
+                                <th>Kills</th>
+                                <th>Deaths</th>
+                                <th>Duration (s)</th>
+                                <th>Reasons</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="matchmaking" class="tab-content">
+                <div class="grid-container" id="matchmaking-grid">
+                    <!-- Cards will be populated here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
